@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+streamlit
+duckdb
+pydantic
+bcrypt
+pandas
+requests
+python-multipart
