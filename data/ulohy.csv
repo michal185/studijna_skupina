@@ -1,0 +1,201 @@
+skupina_id;nazov;popis;stav
+1;Vypocitat priklady - Programovanie 1;Studijna uloha cislo 1 z predmetu Programovanie;DONE
+1;Pripravit prezentaciu - Anglictina 2;Studijna uloha cislo 2 z predmetu Anglictina;OPEN
+1;Naucit sa teoriu - Fyzika 3;Studijna uloha cislo 3 z predmetu Fyzika;DONE
+1;Pripravit sa na test - Programovanie 4;Studijna uloha cislo 4 z predmetu Programovanie;OPEN
+1;Naucit sa teoriu - Matematika 5;Studijna uloha cislo 5 z predmetu Matematika;OPEN
+1;Vypocitat priklady - Databazy 6;Studijna uloha cislo 6 z predmetu Databazy;DONE
+1;Pripravit sa na test - Databazy 7;Studijna uloha cislo 7 z predmetu Databazy;OPEN
+1;Dokoncit projekt - Signaly 8;Studijna uloha cislo 8 z predmetu Signaly;OPEN
+1;Pripravit sa na test - Fyzika 9;Studijna uloha cislo 9 z predmetu Fyzika;IN PROGRESS
+1;Vypracovat zadanie - Anglictina 10;Studijna uloha cislo 10 z predmetu Anglictina;OPEN
+1;Naucit sa teoriu - Operacne systemy 11;Studijna uloha cislo 11 z predmetu Operacne systemy;OPEN
+1;Naucit sa teoriu - Siete 12;Studijna uloha cislo 12 z predmetu Siete;IN PROGRESS
+1;Dokoncit projekt - Operacne systemy 13;Studijna uloha cislo 13 z predmetu Operacne systemy;OPEN
+1;Naucit sa teoriu - Signaly 14;Studijna uloha cislo 14 z predmetu Signaly;IN PROGRESS
+1;Dokoncit projekt - Programovanie 15;Studijna uloha cislo 15 z predmetu Programovanie;DONE
+1;Pripravit prezentaciu - Operacne systemy 16;Studijna uloha cislo 16 z predmetu Operacne systemy;DONE
+1;Vypocitat priklady - Programovanie 17;Studijna uloha cislo 17 z predmetu Programovanie;DONE
+1;Dokoncit projekt - Databazy 18;Studijna uloha cislo 18 z predmetu Databazy;OPEN
+1;Naucit sa teoriu - Databazy 19;Studijna uloha cislo 19 z predmetu Databazy;IN PROGRESS
+1;Skontrolovat riesenie - Anglictina 20;Studijna uloha cislo 20 z predmetu Anglictina;DONE
+1;Vypracovat zadanie - Operacne systemy 21;Studijna uloha cislo 21 z predmetu Operacne systemy;IN PROGRESS
+1;Pripravit prezentaciu - Operacne systemy 22;Studijna uloha cislo 22 z predmetu Operacne systemy;DONE
+1;Naucit sa teoriu - Anglictina 23;Studijna uloha cislo 23 z predmetu Anglictina;DONE
+1;Pripravit prezentaciu - Fyzika 24;Studijna uloha cislo 24 z predmetu Fyzika;OPEN
+1;Pripravit sa na test - Signaly 25;Studijna uloha cislo 25 z predmetu Signaly;IN PROGRESS
+1;Zopakovat ucivo - Databazy 26;Studijna uloha cislo 26 z predmetu Databazy;OPEN
+1;Vypocitat priklady - Databazy 27;Studijna uloha cislo 27 z predmetu Databazy;IN PROGRESS
+1;Dokoncit projekt - Siete 28;Studijna uloha cislo 28 z predmetu Siete;OPEN
+1;Zopakovat ucivo - Databazy 29;Studijna uloha cislo 29 z predmetu Databazy;OPEN
+1;Pripravit sa na test - Signaly 30;Studijna uloha cislo 30 z predmetu Signaly;DONE
+1;Vypracovat zadanie - Signaly 31;Studijna uloha cislo 31 z predmetu Signaly;IN PROGRESS
+1;Pripravit prezentaciu - Fyzika 32;Studijna uloha cislo 32 z predmetu Fyzika;DONE
+1;Pripravit sa na test - Anglictina 33;Studijna uloha cislo 33 z predmetu Anglictina;DONE
+1;Zopakovat ucivo - Siete 34;Studijna uloha cislo 34 z predmetu Siete;OPEN
+1;Skontrolovat riesenie - Fyzika 35;Studijna uloha cislo 35 z predmetu Fyzika;OPEN
+1;Naucit sa teoriu - Matematika 36;Studijna uloha cislo 36 z predmetu Matematika;OPEN
+1;Pripravit sa na test - Fyzika 37;Studijna uloha cislo 37 z predmetu Fyzika;DONE
+1;Pripravit sa na test - Programovanie 38;Studijna uloha cislo 38 z predmetu Programovanie;IN PROGRESS
+1;Dokoncit projekt - Signaly 39;Studijna uloha cislo 39 z predmetu Signaly;DONE
+1;Naucit sa teoriu - Matematika 40;Studijna uloha cislo 40 z predmetu Matematika;DONE
+1;Zopakovat ucivo - Anglictina 41;Studijna uloha cislo 41 z predmetu Anglictina;OPEN
+1;Pripravit sa na test - Anglictina 42;Studijna uloha cislo 42 z predmetu Anglictina;OPEN
+1;Vypocitat priklady - Signaly 43;Studijna uloha cislo 43 z predmetu Signaly;DONE
+1;Vypracovat zadanie - Anglictina 44;Studijna uloha cislo 44 z predmetu Anglictina;DONE
+1;Dokoncit projekt - Programovanie 45;Studijna uloha cislo 45 z predmetu Programovanie;DONE
+1;Vypracovat zadanie - Databazy 46;Studijna uloha cislo 46 z predmetu Databazy;IN PROGRESS
+1;Vypocitat priklady - Fyzika 47;Studijna uloha cislo 47 z predmetu Fyzika;DONE
+1;Skontrolovat riesenie - Operacne systemy 48;Studijna uloha cislo 48 z predmetu Operacne systemy;OPEN
+1;Zopakovat ucivo - Programovanie 49;Studijna uloha cislo 49 z predmetu Programovanie;IN PROGRESS
+1;Vypocitat priklady - Databazy 50;Studijna uloha cislo 50 z predmetu Databazy;OPEN
+1;Naucit sa teoriu - Programovanie 51;Studijna uloha cislo 51 z predmetu Programovanie;DONE
+1;Naucit sa teoriu - Signaly 52;Studijna uloha cislo 52 z predmetu Signaly;DONE
+1;Vypracovat zadanie - Fyzika 53;Studijna uloha cislo 53 z predmetu Fyzika;DONE
+1;Vypracovat zadanie - Signaly 54;Studijna uloha cislo 54 z predmetu Signaly;IN PROGRESS
+1;Pripravit prezentaciu - Siete 55;Studijna uloha cislo 55 z predmetu Siete;DONE
+1;Dokoncit projekt - Databazy 56;Studijna uloha cislo 56 z predmetu Databazy;IN PROGRESS
+1;Skontrolovat riesenie - Operacne systemy 57;Studijna uloha cislo 57 z predmetu Operacne systemy;DONE
+1;Naucit sa teoriu - Signaly 58;Studijna uloha cislo 58 z predmetu Signaly;OPEN
+1;Naucit sa teoriu - Databazy 59;Studijna uloha cislo 59 z predmetu Databazy;IN PROGRESS
+1;Pripravit prezentaciu - Matematika 60;Studijna uloha cislo 60 z predmetu Matematika;DONE
+1;Vypocitat priklady - Databazy 61;Studijna uloha cislo 61 z predmetu Databazy;OPEN
+1;Pripravit prezentaciu - Matematika 62;Studijna uloha cislo 62 z predmetu Matematika;OPEN
+1;Zopakovat ucivo - Matematika 63;Studijna uloha cislo 63 z predmetu Matematika;OPEN
+1;Dokoncit projekt - Databazy 64;Studijna uloha cislo 64 z predmetu Databazy;DONE
+1;Pripravit prezentaciu - Signaly 65;Studijna uloha cislo 65 z predmetu Signaly;DONE
+1;Skontrolovat riesenie - Fyzika 66;Studijna uloha cislo 66 z predmetu Fyzika;OPEN
+1;Pripravit sa na test - Signaly 67;Studijna uloha cislo 67 z predmetu Signaly;OPEN
+1;Naucit sa teoriu - Programovanie 68;Studijna uloha cislo 68 z predmetu Programovanie;DONE
+1;Zopakovat ucivo - Siete 69;Studijna uloha cislo 69 z predmetu Siete;IN PROGRESS
+1;Skontrolovat riesenie - Siete 70;Studijna uloha cislo 70 z predmetu Siete;DONE
+1;Naucit sa teoriu - Matematika 71;Studijna uloha cislo 71 z predmetu Matematika;OPEN
+1;Zopakovat ucivo - Siete 72;Studijna uloha cislo 72 z predmetu Siete;OPEN
+1;Pripravit prezentaciu - Databazy 73;Studijna uloha cislo 73 z predmetu Databazy;OPEN
+1;Vypracovat zadanie - Signaly 74;Studijna uloha cislo 74 z predmetu Signaly;IN PROGRESS
+1;Dokoncit projekt - Fyzika 75;Studijna uloha cislo 75 z predmetu Fyzika;IN PROGRESS
+1;Naucit sa teoriu - Databazy 76;Studijna uloha cislo 76 z predmetu Databazy;IN PROGRESS
+1;Vypocitat priklady - Programovanie 77;Studijna uloha cislo 77 z predmetu Programovanie;DONE
+1;Naucit sa teoriu - Matematika 78;Studijna uloha cislo 78 z predmetu Matematika;OPEN
+1;Pripravit sa na test - Fyzika 79;Studijna uloha cislo 79 z predmetu Fyzika;IN PROGRESS
+1;Pripravit prezentaciu - Signaly 80;Studijna uloha cislo 80 z predmetu Signaly;IN PROGRESS
+1;Vypracovat zadanie - Matematika 81;Studijna uloha cislo 81 z predmetu Matematika;IN PROGRESS
+1;Pripravit sa na test - Matematika 82;Studijna uloha cislo 82 z predmetu Matematika;IN PROGRESS
+1;Dokoncit projekt - Signaly 83;Studijna uloha cislo 83 z predmetu Signaly;IN PROGRESS
+1;Vypracovat zadanie - Signaly 84;Studijna uloha cislo 84 z predmetu Signaly;OPEN
+1;Pripravit prezentaciu - Anglictina 85;Studijna uloha cislo 85 z predmetu Anglictina;OPEN
+1;Zopakovat ucivo - Matematika 86;Studijna uloha cislo 86 z predmetu Matematika;OPEN
+1;Skontrolovat riesenie - Matematika 87;Studijna uloha cislo 87 z predmetu Matematika;DONE
+1;Vypocitat priklady - Fyzika 88;Studijna uloha cislo 88 z predmetu Fyzika;DONE
+1;Vypracovat zadanie - Programovanie 89;Studijna uloha cislo 89 z predmetu Programovanie;OPEN
+1;Pripravit prezentaciu - Programovanie 90;Studijna uloha cislo 90 z predmetu Programovanie;IN PROGRESS
+1;Pripravit prezentaciu - Programovanie 91;Studijna uloha cislo 91 z predmetu Programovanie;DONE
+1;Naucit sa teoriu - Matematika 92;Studijna uloha cislo 92 z predmetu Matematika;IN PROGRESS
+1;Dokoncit projekt - Operacne systemy 93;Studijna uloha cislo 93 z predmetu Operacne systemy;OPEN
+1;Pripravit prezentaciu - Operacne systemy 94;Studijna uloha cislo 94 z predmetu Operacne systemy;IN PROGRESS
+1;Vypracovat zadanie - Siete 95;Studijna uloha cislo 95 z predmetu Siete;DONE
+1;Skontrolovat riesenie - Anglictina 96;Studijna uloha cislo 96 z predmetu Anglictina;IN PROGRESS
+1;Vypocitat priklady - Programovanie 97;Studijna uloha cislo 97 z predmetu Programovanie;IN PROGRESS
+1;Naucit sa teoriu - Programovanie 98;Studijna uloha cislo 98 z predmetu Programovanie;DONE
+1;Dokoncit projekt - Databazy 99;Studijna uloha cislo 99 z predmetu Databazy;OPEN
+1;Naucit sa teoriu - Operacne systemy 100;Studijna uloha cislo 100 z predmetu Operacne systemy;OPEN
+1;Dokoncit projekt - Operacne systemy 101;Studijna uloha cislo 101 z predmetu Operacne systemy;OPEN
+1;Dokoncit projekt - Signaly 102;Studijna uloha cislo 102 z predmetu Signaly;DONE
+1;Dokoncit projekt - Matematika 103;Studijna uloha cislo 103 z predmetu Matematika;DONE
+1;Vypracovat zadanie - Programovanie 104;Studijna uloha cislo 104 z predmetu Programovanie;IN PROGRESS
+1;Naucit sa teoriu - Programovanie 105;Studijna uloha cislo 105 z predmetu Programovanie;DONE
+1;Dokoncit projekt - Fyzika 106;Studijna uloha cislo 106 z predmetu Fyzika;IN PROGRESS
+1;Zopakovat ucivo - Databazy 107;Studijna uloha cislo 107 z predmetu Databazy;OPEN
+1;Skontrolovat riesenie - Anglictina 108;Studijna uloha cislo 108 z predmetu Anglictina;IN PROGRESS
+1;Naucit sa teoriu - Matematika 109;Studijna uloha cislo 109 z predmetu Matematika;DONE
+1;Dokoncit projekt - Siete 110;Studijna uloha cislo 110 z predmetu Siete;OPEN
+1;Zopakovat ucivo - Matematika 111;Studijna uloha cislo 111 z predmetu Matematika;OPEN
+1;Vypracovat zadanie - Anglictina 112;Studijna uloha cislo 112 z predmetu Anglictina;DONE
+1;Pripravit sa na test - Signaly 113;Studijna uloha cislo 113 z predmetu Signaly;DONE
+1;Naucit sa teoriu - Matematika 114;Studijna uloha cislo 114 z predmetu Matematika;OPEN
+1;Vypocitat priklady - Fyzika 115;Studijna uloha cislo 115 z predmetu Fyzika;IN PROGRESS
+1;Pripravit sa na test - Fyzika 116;Studijna uloha cislo 116 z predmetu Fyzika;OPEN
+1;Dokoncit projekt - Matematika 117;Studijna uloha cislo 117 z predmetu Matematika;IN PROGRESS
+1;Zopakovat ucivo - Matematika 118;Studijna uloha cislo 118 z predmetu Matematika;OPEN
+1;Naucit sa teoriu - Databazy 119;Studijna uloha cislo 119 z predmetu Databazy;IN PROGRESS
+1;Vypracovat zadanie - Siete 120;Studijna uloha cislo 120 z predmetu Siete;OPEN
+1;Vypracovat zadanie - Fyzika 121;Studijna uloha cislo 121 z predmetu Fyzika;IN PROGRESS
+1;Vypracovat zadanie - Matematika 122;Studijna uloha cislo 122 z predmetu Matematika;DONE
+1;Pripravit sa na test - Operacne systemy 123;Studijna uloha cislo 123 z predmetu Operacne systemy;DONE
+1;Dokoncit projekt - Databazy 124;Studijna uloha cislo 124 z predmetu Databazy;OPEN
+1;Pripravit sa na test - Programovanie 125;Studijna uloha cislo 125 z predmetu Programovanie;OPEN
+1;Pripravit prezentaciu - Signaly 126;Studijna uloha cislo 126 z predmetu Signaly;OPEN
+1;Zopakovat ucivo - Signaly 127;Studijna uloha cislo 127 z predmetu Signaly;IN PROGRESS
+1;Pripravit prezentaciu - Databazy 128;Studijna uloha cislo 128 z predmetu Databazy;OPEN
+1;Pripravit sa na test - Databazy 129;Studijna uloha cislo 129 z predmetu Databazy;IN PROGRESS
+1;Naucit sa teoriu - Anglictina 130;Studijna uloha cislo 130 z predmetu Anglictina;IN PROGRESS
+1;Pripravit sa na test - Operacne systemy 131;Studijna uloha cislo 131 z predmetu Operacne systemy;DONE
+1;Vypocitat priklady - Operacne systemy 132;Studijna uloha cislo 132 z predmetu Operacne systemy;OPEN
+1;Vypracovat zadanie - Anglictina 133;Studijna uloha cislo 133 z predmetu Anglictina;DONE
+1;Vypocitat priklady - Anglictina 134;Studijna uloha cislo 134 z predmetu Anglictina;OPEN
+1;Zopakovat ucivo - Siete 135;Studijna uloha cislo 135 z predmetu Siete;DONE
+1;Pripravit sa na test - Operacne systemy 136;Studijna uloha cislo 136 z predmetu Operacne systemy;DONE
+1;Pripravit sa na test - Programovanie 137;Studijna uloha cislo 137 z predmetu Programovanie;DONE
+1;Dokoncit projekt - Databazy 138;Studijna uloha cislo 138 z predmetu Databazy;OPEN
+1;Vypocitat priklady - Siete 139;Studijna uloha cislo 139 z predmetu Siete;DONE
+1;Zopakovat ucivo - Databazy 140;Studijna uloha cislo 140 z predmetu Databazy;IN PROGRESS
+1;Zopakovat ucivo - Programovanie 141;Studijna uloha cislo 141 z predmetu Programovanie;DONE
+1;Naucit sa teoriu - Operacne systemy 142;Studijna uloha cislo 142 z predmetu Operacne systemy;DONE
+1;Dokoncit projekt - Anglictina 143;Studijna uloha cislo 143 z predmetu Anglictina;DONE
+1;Zopakovat ucivo - Siete 144;Studijna uloha cislo 144 z predmetu Siete;IN PROGRESS
+1;Vypracovat zadanie - Anglictina 145;Studijna uloha cislo 145 z predmetu Anglictina;OPEN
+1;Pripravit sa na test - Siete 146;Studijna uloha cislo 146 z predmetu Siete;DONE
+1;Dokoncit projekt - Fyzika 147;Studijna uloha cislo 147 z predmetu Fyzika;IN PROGRESS
+1;Dokoncit projekt - Matematika 148;Studijna uloha cislo 148 z predmetu Matematika;IN PROGRESS
+1;Pripravit sa na test - Databazy 149;Studijna uloha cislo 149 z predmetu Databazy;DONE
+1;Skontrolovat riesenie - Operacne systemy 150;Studijna uloha cislo 150 z predmetu Operacne systemy;IN PROGRESS
+1;Pripravit prezentaciu - Signaly 151;Studijna uloha cislo 151 z predmetu Signaly;DONE
+1;Vypracovat zadanie - Signaly 152;Studijna uloha cislo 152 z predmetu Signaly;DONE
+1;Dokoncit projekt - Programovanie 153;Studijna uloha cislo 153 z predmetu Programovanie;DONE
+1;Naucit sa teoriu - Operacne systemy 154;Studijna uloha cislo 154 z predmetu Operacne systemy;OPEN
+1;Pripravit prezentaciu - Anglictina 155;Studijna uloha cislo 155 z predmetu Anglictina;OPEN
+1;Vypocitat priklady - Fyzika 156;Studijna uloha cislo 156 z predmetu Fyzika;OPEN
+1;Skontrolovat riesenie - Databazy 157;Studijna uloha cislo 157 z predmetu Databazy;DONE
+1;Skontrolovat riesenie - Programovanie 158;Studijna uloha cislo 158 z predmetu Programovanie;IN PROGRESS
+1;Pripravit sa na test - Databazy 159;Studijna uloha cislo 159 z predmetu Databazy;IN PROGRESS
+1;Pripravit prezentaciu - Siete 160;Studijna uloha cislo 160 z predmetu Siete;OPEN
+1;Naucit sa teoriu - Matematika 161;Studijna uloha cislo 161 z predmetu Matematika;IN PROGRESS
+1;Vypracovat zadanie - Databazy 162;Studijna uloha cislo 162 z predmetu Databazy;DONE
+1;Vypocitat priklady - Signaly 163;Studijna uloha cislo 163 z predmetu Signaly;DONE
+1;Naucit sa teoriu - Databazy 164;Studijna uloha cislo 164 z predmetu Databazy;IN PROGRESS
+1;Skontrolovat riesenie - Fyzika 165;Studijna uloha cislo 165 z predmetu Fyzika;DONE
+1;Skontrolovat riesenie - Operacne systemy 166;Studijna uloha cislo 166 z predmetu Operacne systemy;DONE
+1;Skontrolovat riesenie - Siete 167;Studijna uloha cislo 167 z predmetu Siete;OPEN
+1;Skontrolovat riesenie - Signaly 168;Studijna uloha cislo 168 z predmetu Signaly;IN PROGRESS
+1;Dokoncit projekt - Databazy 169;Studijna uloha cislo 169 z predmetu Databazy;DONE
+1;Pripravit prezentaciu - Signaly 170;Studijna uloha cislo 170 z predmetu Signaly;IN PROGRESS
+1;Naucit sa teoriu - Signaly 171;Studijna uloha cislo 171 z predmetu Signaly;DONE
+1;Pripravit prezentaciu - Anglictina 172;Studijna uloha cislo 172 z predmetu Anglictina;IN PROGRESS
+1;Zopakovat ucivo - Operacne systemy 173;Studijna uloha cislo 173 z predmetu Operacne systemy;DONE
+1;Vypracovat zadanie - Programovanie 174;Studijna uloha cislo 174 z predmetu Programovanie;OPEN
+1;Pripravit sa na test - Databazy 175;Studijna uloha cislo 175 z predmetu Databazy;DONE
+1;Pripravit prezentaciu - Fyzika 176;Studijna uloha cislo 176 z predmetu Fyzika;OPEN
+1;Pripravit sa na test - Siete 177;Studijna uloha cislo 177 z predmetu Siete;IN PROGRESS
+1;Pripravit sa na test - Signaly 178;Studijna uloha cislo 178 z predmetu Signaly;OPEN
+1;Pripravit sa na test - Databazy 179;Studijna uloha cislo 179 z predmetu Databazy;IN PROGRESS
+1;Pripravit sa na test - Matematika 180;Studijna uloha cislo 180 z predmetu Matematika;IN PROGRESS
+1;Zopakovat ucivo - Matematika 181;Studijna uloha cislo 181 z predmetu Matematika;IN PROGRESS
+1;Pripravit sa na test - Siete 182;Studijna uloha cislo 182 z predmetu Siete;DONE
+1;Skontrolovat riesenie - Databazy 183;Studijna uloha cislo 183 z predmetu Databazy;OPEN
+1;Pripravit sa na test - Anglictina 184;Studijna uloha cislo 184 z predmetu Anglictina;IN PROGRESS
+1;Pripravit sa na test - Matematika 185;Studijna uloha cislo 185 z predmetu Matematika;IN PROGRESS
+1;Vypracovat zadanie - Siete 186;Studijna uloha cislo 186 z predmetu Siete;IN PROGRESS
+1;Vypocitat priklady - Fyzika 187;Studijna uloha cislo 187 z predmetu Fyzika;IN PROGRESS
+1;Naucit sa teoriu - Matematika 188;Studijna uloha cislo 188 z predmetu Matematika;DONE
+1;Vypracovat zadanie - Siete 189;Studijna uloha cislo 189 z predmetu Siete;IN PROGRESS
+1;Vypocitat priklady - Fyzika 190;Studijna uloha cislo 190 z predmetu Fyzika;IN PROGRESS
+1;Zopakovat ucivo - Siete 191;Studijna uloha cislo 191 z predmetu Siete;OPEN
+1;Zopakovat ucivo - Signaly 192;Studijna uloha cislo 192 z predmetu Signaly;IN PROGRESS
+1;Dokoncit projekt - Siete 193;Studijna uloha cislo 193 z predmetu Siete;IN PROGRESS
+1;Naucit sa teoriu - Anglictina 194;Studijna uloha cislo 194 z predmetu Anglictina;IN PROGRESS
+1;Vypocitat priklady - Matematika 195;Studijna uloha cislo 195 z predmetu Matematika;IN PROGRESS
+1;Naucit sa teoriu - Databazy 196;Studijna uloha cislo 196 z predmetu Databazy;DONE
+1;Vypocitat priklady - Matematika 197;Studijna uloha cislo 197 z predmetu Matematika;OPEN
+1;Vypocitat priklady - Databazy 198;Studijna uloha cislo 198 z predmetu Databazy;DONE
+1;Pripravit prezentaciu - Fyzika 199;Studijna uloha cislo 199 z predmetu Fyzika;OPEN
+1;Naucit sa teoriu - Signaly 200;Studijna uloha cislo 200 z predmetu Signaly;DONE

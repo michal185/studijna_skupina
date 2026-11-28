@@ -1,5 +1,9 @@
+import csv
+import io
 
-from fastapi import FastAPI, HTTPException, Depends, Header
+from pydantic import ValidationError
+
+from fastapi import FastAPI, HTTPException, Depends, UploadFile, File
 from fastapi.security import HTTPBearer, HTTPAuthorizationCredentials
 
 from server import db, auth
@@ -266,3 +270,92 @@ def vymaz_ulohu(
 ):
     if not db.zmaz_ulohu(uloha_id):
         raise HTTPException(status_code=404, detail="Uloha neexistuje")
+
+
+
+# Import uloh z CSV suboru
+
+@app.post("/import/ulohy")
+async def import_uloh(
+    subor: UploadFile = File(...),
+    pouzivatel=Depends(vyzaduj_admina)
+):
+    if not subor.filename or not subor.filename.lower().endswith(".csv"):
+        raise HTTPException(
+            status_code=422,
+            detail="Subor musi byt vo formate CSV"
+        )
+
+    obsah = await subor.read()
+
+    if len(obsah) > 2_000_000:
+        raise HTTPException(
+            status_code=422,
+            detail="Subor je prilis velky"
+        )
+
+    try:
+        text = obsah.decode("utf-8-sig")
+    except UnicodeDecodeError:
+        raise HTTPException(
+            status_code=422,
+            detail="Subor musi pouzivat UTF-8"
+        )
+
+    citac = csv.DictReader(io.StringIO(text), delimiter=";")
+
+    povinne_stlpce = {"skupina_id", "nazov", "popis", "stav"}
+
+    if citac.fieldnames is None or set(citac.fieldnames) != povinne_stlpce:
+        raise HTTPException(
+            status_code=422,
+            detail="CSV musi obsahovat stlpce: skupina_id, nazov, popis, stav"
+        )
+
+    pridane = 0
+    chyby = []
+
+    for cislo_riadku, riadok in enumerate(citac, start=2):
+        try:
+            udaje = NovaUloha.model_validate(riadok)
+
+            over_skupinu(udaje.skupina_id)
+
+            db.pridaj_ulohu(
+                udaje.skupina_id,
+                udaje.nazov,
+                udaje.popis,
+                udaje.stav
+            )
+
+            pridane += 1
+
+        except ValidationError as e:
+            chyby.append({
+                "riadok": cislo_riadku,
+                "dovod": str(e.errors()[0]["msg"])
+            })
+
+        except HTTPException as e:
+            chyby.append({
+                "riadok": cislo_riadku,
+                "dovod": e.detail
+            })
+
+        except (ValueError, TypeError) as e:
+            chyby.append({
+                "riadok": cislo_riadku,
+                "dovod": str(e)
+            })
+
+        except Exception:
+            chyby.append({
+                "riadok": cislo_riadku,
+                "dovod": "Nepodarilo sa ulozit zaznam"
+            })
+
+    return {
+        "pridane": pridane,
+        "pocet_chyb": len(chyby),
+        "chyby": chyby
+    }

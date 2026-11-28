@@ -1,0 +1,4 @@
+skupina_id;nazov;popis;stav
+1;Testovacia platna uloha;Spravny zaznam;OPEN
+1;Testovacia chybna uloha;Nespravny stav;HOTOVO
+9999;Neexistujuca skupina;Nespravne ID;OPEN
