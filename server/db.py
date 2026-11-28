@@ -75,3 +75,162 @@ def vytvor_tabulky():
 
 if __name__ == "__main__":
     vytvor_tabulky()
+
+
+
+# Funkcie na pracu s pouzivatelmi
+
+def pridaj_pouzivatela(meno, heslo_hash, rola="clen"):
+    con = pripoj_db()
+    try:
+        vysledok = con.execute("""
+            INSERT INTO pouzivatelia (meno, heslo_hash, rola)
+            VALUES (?, ?, ?)
+            RETURNING id
+        """, [meno, heslo_hash, rola]).fetchone()
+
+        return vysledok[0]
+    finally:
+        con.close()
+
+
+def najdi_pouzivatela(meno):
+    con = pripoj_db()
+    try:
+        return con.execute("""
+            SELECT id, meno, heslo_hash, rola
+            FROM pouzivatelia
+            WHERE meno = ?
+        """, [meno]).fetchone()
+    finally:
+        con.close()
+
+
+def najdi_pouzivatela_id(pouzivatel_id):
+    con = pripoj_db()
+    try:
+        return con.execute("""
+            SELECT id, meno, rola
+            FROM pouzivatelia
+            WHERE id = ?
+        """, [pouzivatel_id]).fetchone()
+    finally:
+        con.close()
+
+
+# Funkcie na pracu so skupinami
+
+def pridaj_skupinu(nazov, popis):
+    con = pripoj_db()
+    try:
+        vysledok = con.execute("""
+            INSERT INTO skupiny (nazov, popis)
+            VALUES (?, ?)
+            RETURNING id
+        """, [nazov, popis]).fetchone()
+
+        return vysledok[0]
+    finally:
+        con.close()
+
+
+def pridaj_clenstvo(pouzivatel_id, skupina_id):
+    con = pripoj_db()
+    try:
+        con.execute("""
+            INSERT INTO clenstva (pouzivatel_id, skupina_id)
+            VALUES (?, ?)
+        """, [pouzivatel_id, skupina_id])
+    finally:
+        con.close()
+
+
+def je_clenom(pouzivatel_id, skupina_id):
+    con = pripoj_db()
+    try:
+        vysledok = con.execute("""
+            SELECT 1 FROM clenstva
+            WHERE pouzivatel_id = ? AND skupina_id = ?
+        """, [pouzivatel_id, skupina_id]).fetchone()
+
+        return vysledok is not None
+    finally:
+        con.close()
+
+
+# Funkcie na pracu s ulohami
+
+def pridaj_ulohu(skupina_id, nazov, popis, stav):
+    con = pripoj_db()
+    try:
+        vysledok = con.execute("""
+            INSERT INTO ulohy (skupina_id, nazov, popis, stav)
+            VALUES (?, ?, ?, ?)
+            RETURNING id
+        """, [skupina_id, nazov, popis, stav]).fetchone()
+
+        return vysledok[0]
+    finally:
+        con.close()
+
+
+def najdi_ulohu(uloha_id):
+    con = pripoj_db()
+    try:
+        return con.execute("""
+            SELECT id, skupina_id, nazov, popis, stav
+            FROM ulohy
+            WHERE id = ?
+        """, [uloha_id]).fetchone()
+    finally:
+        con.close()
+
+
+def zoznam_uloh(pouzivatel_id, je_admin=False):
+    con = pripoj_db()
+    try:
+        if je_admin:
+            return con.execute("""
+                SELECT id, skupina_id, nazov, popis, stav
+                FROM ulohy
+                ORDER BY id
+            """).fetchall()
+
+        return con.execute("""
+            SELECT u.id, u.skupina_id, u.nazov, u.popis, u.stav
+            FROM ulohy u
+            JOIN clenstva c ON u.skupina_id = c.skupina_id
+            WHERE c.pouzivatel_id = ?
+            ORDER BY u.id
+        """, [pouzivatel_id]).fetchall()
+    finally:
+        con.close()
+
+
+def uprav_ulohu(uloha_id, nazov, popis, stav):
+    con = pripoj_db()
+    try:
+        vysledok = con.execute("""
+            UPDATE ulohy
+            SET nazov = ?, popis = ?, stav = ?
+            WHERE id = ?
+            RETURNING id
+        """, [nazov, popis, stav, uloha_id]).fetchone()
+
+        return vysledok is not None
+    finally:
+        con.close()
+
+
+def zmaz_ulohu(uloha_id):
+    con = pripoj_db()
+    try:
+        vysledok = con.execute("""
+            DELETE FROM ulohy
+            WHERE id = ?
+            RETURNING id
+        """, [uloha_id]).fetchone()
+
+        return vysledok is not None
+    finally:
+        con.close()
