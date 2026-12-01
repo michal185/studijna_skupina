@@ -173,10 +173,11 @@ if not uspech_ulohy:
 
 
 # Hlavne zalozky
-tab_skupiny, tab_ulohy, tab_sprava = st.tabs([
+tab_skupiny, tab_ulohy, tab_sprava, tab_statistiky = st.tabs([
     "Skupiny",
     "Ulohy",
-    "Sprava"
+    "Sprava",
+    "Statistiky"
 ])
 
 
@@ -382,3 +383,83 @@ with tab_sprava:
 
         else:
             st.info("Zatial nie su vytvorene ziadne ulohy.")
+
+
+# Grafy a statistiky
+with tab_statistiky:
+    st.subheader("Statistiky studijnych uloh")
+
+    if ulohy:
+        df_stat = pd.DataFrame(ulohy)
+
+        pocet_vsetkych = len(df_stat)
+        pocet_hotovych = int((df_stat["stav"] == "DONE").sum())
+        percento = (pocet_hotovych / pocet_vsetkych) * 100
+
+        # Nazvy skupin podla ID
+        nazvy_skupin = {
+            s["id"]: s["nazov"]
+            for s in skupiny
+        }
+
+        df_stat["skupina"] = df_stat["skupina_id"].map(
+            nazvy_skupin
+        ).fillna("Neznama skupina")
+
+        # Pocet uloh podla skupin
+        ulohy_skupiny = (
+            df_stat.groupby("skupina")
+            .size()
+            .sort_values(ascending=False)
+        )
+
+        naj_skupina = ulohy_skupiny.index[0]
+        naj_pocet = int(ulohy_skupiny.iloc[0])
+
+        # Tri analyticke otazky
+        st.markdown("### Analyticke otazky")
+
+        st.write("1. Kolko uloh je dokoncenych?")
+        st.success(f"Dokoncenych uloh: {pocet_hotovych}")
+
+        st.write("2. Ktora skupina ma najviac uloh?")
+        st.success(
+            f"{naj_skupina} - {naj_pocet} uloh"
+        )
+
+        st.write("3. Ake percento uloh je dokoncenych?")
+        st.success(f"{percento:.2f} %")
+
+        st.divider()
+
+        # Graf 1 - pocet uloh podla stavu
+        st.markdown("### Graf 1 - Ulohy podla stavu")
+
+        pocet_stavov = (
+            df_stat["stav"]
+            .value_counts()
+            .reindex(
+                ["OPEN", "IN PROGRESS", "DONE"],
+                fill_value=0
+            )
+        )
+
+        st.bar_chart(
+            pocet_stavov,
+            x_label="Stav ulohy",
+            y_label="Pocet uloh"
+        )
+
+        st.divider()
+
+        # Graf 2 - pocet uloh podla skupiny
+        st.markdown("### Graf 2 - Ulohy podla skupiny")
+
+        st.bar_chart(
+            ulohy_skupiny,
+            x_label="Studijna skupina",
+            y_label="Pocet uloh"
+        )
+
+    else:
+        st.info("Zatial nie su dostupne udaje pre statistiky.")
